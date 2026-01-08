@@ -1,0 +1,1 @@
+g++ gpu_filter.cpp -o simple -lopencv_core -lopencv_imgproc -lopencv_imgcodecs -lopencv_gpu -I/usr/include/opencv -I./opencv/modules/gpu/include/ -I./opencv/modules/core/include/ /usr/include/opencv4/opencv2/
